@@ -1,0 +1,17 @@
+This repository contains scripts for domestic water use modeling, including gridding, uncertainty estimation, and visualization. The workflow is organized into clear steps as follows:
+
+Gridding (Main Workflow)
+Script: Domestic_Model_Used_For_Gridding.py
+Input: Domestic_Data_Set.xlsx
+Purpose: Spatially distributes domestic water use across the study domain (gridding of domestic demand).
+Uncertainty Estimation (Main Workflow)
+Script: Uncertenity_Calculator.py
+Input: Domestic_Data_Set.xlsx
+Output: LCD_Predictions_With_withdrawal_Uncertainty.xlsx
+Purpose: Generates domestic water withdrawal and consumption estimates with associated uncertainty ranges.
+Uncertainty Visualization
+Script: Uncertenity_Grapher.py
+Inputs:
+LCD_Predictions_With_withdrawal_Uncertainty.xlsx
+Additional observed uncertainty dataset
+Purpose: Produces plots for withdrawal and consumption uncertainty.
